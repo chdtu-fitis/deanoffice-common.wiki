@@ -1,5 +1,5 @@
-**1. Іменування гілок**//
-шаблон: номер_issue-вид_issue/опис_гілки//
+**1. Іменування гілок**\
+шаблон: номер_issue-вид_issue/опис_гілки\
 Номер issue пишеться без #//
 Вид issue відображає label в issue в github; можливі варіанти: feat, fix, enhance, refactor//
 Приклад: 187-feat/exam-report, 145-fix/wrong-total-in-debtors-report//
