@@ -17,4 +17,5 @@ refactor - рефакторинг\
 **3. Оформлення pull request**\
 В заголовку pull request ОБОВ'ЯЗКОВО повинен бути номер issue\
 Один pull request робиться на ОДНЕ issue\
-ОБОВ'ЯЗКОВО при створенні pull request ставити Assignee, Label, Project, Milestone
+ОБОВ'ЯЗКОВО при створенні pull request ставити Assignee, Label, Milestone\
+НЕ виставляємо Project
