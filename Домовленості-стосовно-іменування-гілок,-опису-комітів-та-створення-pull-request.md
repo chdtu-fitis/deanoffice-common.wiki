@@ -1,7 +1,7 @@
 **1. Іменування гілок**\
 **шаблон:** номер_issue-вид_issue/опис_гілки\
 **Номер issue** пишеться без #\
-**Вид issue** відображає label в issue в github; можливі варіанти: feat, fix, enhance, refactor\
+**Вид issue** відображає label в issue в github; можливі варіанти: feat, fix, enhance, complement, refactor\
 **Приклад:** 187-feat/exam-report, 145-fix/wrong-total-in-debtors-report\
 Окрема гілка робиться на кожне issue\
 \
